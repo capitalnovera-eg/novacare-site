@@ -27,12 +27,12 @@ h2{color:var(--dark);font-size:clamp(22px,3vw,28px);margin:0 0 6px}
 /* ---------- header ---------- */
 header{background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
   position:sticky;top:0;z-index:50}
-.bar{display:flex;align-items:center;gap:8px;min-height:66px;flex-wrap:nowrap;position:relative}
+.bar{display:flex;align-items:center;gap:8px;min-height:66px;flex-wrap:nowrap;position:relative;max-width:none;width:100%;padding:0 20px}
 .logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;color:var(--dark);text-decoration:none;font-size:19px;flex:0 0 auto}
 .logo:hover{text-decoration:none}
 .logo svg{width:auto;height:40px;flex:none}
-nav{display:flex;gap:2px;flex-wrap:nowrap;align-items:center;margin-inline-start:auto;min-width:0;flex:0 1 auto;overflow-x:auto;scrollbar-width:none}
-.cta{display:flex;gap:6px;align-items:center;margin-inline-start:8px;flex:0 0 auto}
+nav{display:flex;gap:2px;flex-wrap:nowrap;align-items:center;justify-content:center;margin-inline-start:10px;min-width:0;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;padding:0 4px}
+.cta{display:flex;gap:6px;align-items:center;margin-inline-start:10px;flex:0 0 auto}
 nav::-webkit-scrollbar{display:none}
 nav a{white-space:nowrap}
 nav a{padding:6px 8px;border-radius:var(--r-sm);text-decoration:none;color:var(--ink);font-size:15px;transition:background .15s,color .15s}
